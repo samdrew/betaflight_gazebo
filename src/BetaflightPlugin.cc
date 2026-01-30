@@ -1579,7 +1579,7 @@ bool gz::sim::systems::BetaflightPlugin::ReceiveServoPacket()
             if (i < MAX_MOTORS)
             {
                 // std::cout << i << ": " << pkt.motorSpeed[i] << "\n";
-                this->dataPtr->controls[i].cmd = this->dataPtr->controls[i].maxRpm *
+                this->dataPtr->controls[i].cmd = this->dataPtr->controls[i].multiplier *
                         pkt.motorSpeed[i];
             }
             else
